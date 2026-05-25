@@ -1,0 +1,7 @@
+Activated Cytotoxic Lymphocyte from Carcinoma: Mean of Nearest Neighbour Distance
+Cytotoxic Immune Cell from Carcinoma: Mean of Nearest Neighbour Distance
+Cytotoxic T Cell and NK Cell from Carcinoma: Mean of Nearest Neighbour Distance
+Exhausted Memory Cell from Carcinoma: Mean of Nearest Neighbour Distance
+Macrophage and Monocytes from Carcinoma: Mean of Nearest Neighbour Distance
+PD-L1 Checkpoint Expression from Carcinoma: Mean of Nearest Neighbour Distance
+Pro Tumor Macrophage from Carcinoma: Mean of Nearest Neighbour Distance

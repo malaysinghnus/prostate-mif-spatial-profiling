@@ -1,0 +1,14 @@
+Activated Cytotoxic Lymphocyte from Carcinoma: Mean of Mean Neighbour Distance
+Cytotoxic Immune Cell from Carcinoma: Mean of Mean Neighbour Distance
+Cytotoxic T Cell and NK Cell from Carcinoma: Mean of Mean Neighbour Distance
+Exhausted Memory Cell from Carcinoma: Mean of Mean Neighbour Distance
+Exhausted Memory T Cell from Carcinoma: Mean of Mean Neighbour Distance
+Macrophage and Monocytes from Carcinoma: Mean of Mean Neighbour Distance
+Memory Cell from Carcinoma: Mean of Mean Neighbour Distance
+Memory T Cell from Carcinoma: Mean of Mean Neighbour Distance
+PD-L1 Checkpoint Expression from Carcinoma: Mean of Mean Neighbour Distance
+Pro Tumor Macrophage from Carcinoma: Mean of Mean Neighbour Distance
+Proliferating Cell from Carcinoma: Mean of Mean Neighbour Distance
+Proliferative Tumor Index from Carcinoma: Mean of Mean Neighbour Distance
+T Cell (PD-1 kit) from Carcinoma: Mean of Mean Neighbour Distance
+T Cell (T-act kit) from Carcinoma: Mean of Mean Neighbour Distance

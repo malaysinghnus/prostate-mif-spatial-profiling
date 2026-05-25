@@ -1,0 +1,4 @@
+Linux malays-pc 6.5.0-41-generic #41~22.04.2-Ubuntu SMP PREEMPT_DYNAMIC Mon Jun  3 11:32:55 UTC 2 x86_64 x86_64 x86_64 GNU/Linux
+2024-06-20 17:07:40
+Python:  3.8.19 (default, Apr  6 2024, 17:58:10) 
+[GCC 11.4.0]

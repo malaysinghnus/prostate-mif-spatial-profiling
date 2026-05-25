@@ -1,0 +1,7 @@
+Activated Cytotoxic Lymphocyte from Carcinoma: Mean of Neighbour Density
+Cytotoxic Immune Cell from Carcinoma: Mean of Neighbour Density
+Cytotoxic T Cell and NK Cell from Carcinoma: Mean of Neighbour Density
+Exhausted Memory Cell from Carcinoma: Mean of Neighbour Density
+Macrophage and Monocytes from Carcinoma: Mean of Neighbour Density
+PD-L1 Checkpoint Expression from Carcinoma: Mean of Neighbour Density
+Pro Tumor Macrophage from Carcinoma: Mean of Neighbour Density

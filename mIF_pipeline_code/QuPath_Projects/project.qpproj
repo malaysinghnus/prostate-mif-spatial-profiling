@@ -1,0 +1,478 @@
+{
+  "version": "0.2.0-m2",
+  "createTimestamp": 1568698593296,
+  "modifyTimestamp": 1568698593296,
+  "uri": "file:/D:/codes/Multiplex_Ultivue/source_code/QuPath_Projects/project.qpproj",
+  "images": [
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/384_18_S2_PDL1_20x_with_global_mask.qptiff",
+      "name": "384_18_S2_PDL1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "facbcdfd-9eb3-4394-aa02-e3fe3567456f"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/384_18_S3_PD1_20x_with_global_mask.qptiff",
+      "name": "384_18_S3_PD1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "a680b9d7-75b1-4d7e-9fc8-aae4dc304b65"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/384_18_S4_Tact_20x_with_global_mask.qptiff",
+      "name": "384_18_S4_Tact_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "a1cecb43-2845-4bb8-a311-425056ae82a0"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/896_17_S2_PDL1_20x_with_global_mask.qptiff",
+      "name": "896_17_S2_PDL1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "c547b7ad-fe82-41fb-a6bc-c98a6994667e"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/896_17_S3_PD1_20x_with_global_mask.qptiff",
+      "name": "896_17_S3_PD1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "a6b922b1-a0e1-42ca-84c0-adb83edf6530"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/896_17_S4_Tact_20x_with_global_mask.qptiff",
+      "name": "896_17_S4_Tact_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "472e83ca-b461-4138-8c08-d20db42b498c"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/960_18_S2_PDL1_20x_with_global_mask.qptiff",
+      "name": "960_18_S2_PDL1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "293ba88c-e6c1-4cce-a91d-f694bc6cac39"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/960_18_S3_PD1_20x_with_global_mask.qptiff",
+      "name": "960_18_S3_PD1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "11c2c76e-5eeb-401b-b9ce-0a7f0f514c89"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/960_18_S4_Tact_20x_with_global_mask.qptiff",
+      "name": "960_18_S4_Tact_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "823dae97-cdc6-4759-bc86-92a8f0ea97de"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/1023_17_S2_PDL1_20x_with_global_mask.qptiff",
+      "name": "1023_17_S2_PDL1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "70fd293b-f582-4277-9bea-52e0cc35ec6a"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/1023_17_S3_PD1_20x_with_global_mask.qptiff",
+      "name": "1023_17_S3_PD1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "c4e5ad02-311a-4bb0-a22e-39ed3c721d9b"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/1023_17_S4_Tact_20x_with_global_mask.qptiff",
+      "name": "1023_17_S4_Tact_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "18440ca0-18e8-43f4-9f65-d0813c7592ba"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/3703_16_S2_PDL1_20x_with_global_mask.qptiff",
+      "name": "3703_16_S2_PDL1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "1c710321-619b-49e2-8df0-60cd1fece0f2"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/3703_16_S3_PD1_20x_with_global_mask.qptiff",
+      "name": "3703_16_S3_PD1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "0771a364-68d1-40e3-8bc6-e2c98001332e"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/3703_16_S4_Tact_20x_with_global_mask.qptiff",
+      "name": "3703_16_S4_Tact_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "84d73963-b918-427e-8869-51fc939e1c7b"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/4347_18_S2_PDL1_20x_with_global_mask.qptiff",
+      "name": "4347_18_S2_PDL1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "d65dd615-1924-4e6e-b7a9-bee546efaab0"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/4347_18_S3_PD1_20x_with_global_mask.qptiff",
+      "name": "4347_18_S3_PD1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "a5bb24bb-6e2c-4738-939a-77381c6b3e5d"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/4347_18_S4_Tact_20x_with_global_mask.qptiff",
+      "name": "4347_18_S4_Tact_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "57e9391d-adeb-4fa4-944a-c1c158e40d98"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/4650_17_S2_PDL1_20x_with_global_mask.qptiff",
+      "name": "4650_17_S2_PDL1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "52680fd4-7fcc-4c22-836f-1ebfb3a4f105"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/4650_17_S3_PD1_20x_with_global_mask.qptiff",
+      "name": "4650_17_S3_PD1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "dfe086b9-7ef8-4d55-8ef8-90de43950c61"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/4650_17_S4_Tact_20x_with_global_mask.qptiff",
+      "name": "4650_17_S4_Tact_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "4ed53d05-611f-429f-933e-5968d3c251be"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/5369_15_S2_PDL1_20x_with_global_mask.qptiff",
+      "name": "5369_15_S2_PDL1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "af8c5610-4265-49e4-9c56-7b96cf82cdd1"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/5369_15_S3_PD1_20x_with_global_mask.qptiff",
+      "name": "5369_15_S3_PD1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "7f09a790-c6fb-4152-8db1-d1f9c343831d"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/5369_15_S4_Tact_20x_with_global_mask.qptiff",
+      "name": "5369_15_S4_Tact_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "bf3c5f26-b641-44fd-af6c-33653156fb82"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/9334_17_S2_PDL1_20x_with_global_mask.qptiff",
+      "name": "9334_17_S2_PDL1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "0e38986f-f39e-4f67-8aa4-240ffa38c00d"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/9334_17_S3_PD1_20x_with_global_mask.qptiff",
+      "name": "9334_17_S3_PD1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "829b7884-d542-4caf-b39a-2627e58682d2"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/9334_17_S4_Tact_20x_with_global_mask.qptiff",
+      "name": "9334_17_S4_Tact_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "e4ad3d99-b930-4e1b-ab98-be4afa7cc263"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/9789_18_S2_PDL1_20x_with_global_mask.qptiff",
+      "name": "9789_18_S2_PDL1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "c91d06df-1f3a-4e79-aa28-a93ac7c0fdfd"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/9789_18_S3_PD1_20x_with_global_mask.qptiff",
+      "name": "9789_18_S3_PD1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "27a05e6a-343c-449d-a28e-91796c995f59"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/9789_18_S4_Tact_20x_with_global_mask.qptiff",
+      "name": "9789_18_S4_Tact_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "d39ba54a-0970-4352-ac8d-0eba721a1e50"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/11366_18_S2_PDL1_20x_with_global_mask.qptiff",
+      "name": "11366_18_S2_PDL1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "99d8bde9-05f9-4607-8717-da4bd9428c3b"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/11366_18_S3_PD1_20x_with_global_mask.qptiff",
+      "name": "11366_18_S3_PD1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "e688bb5a-ae3d-48f8-9ae2-1fadd547c6fa"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/11366_18_S4_Tact_20x_with_global_mask.qptiff",
+      "name": "11366_18_S4_Tact_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "53547ce9-be0c-40a6-b47d-dcbff1e9a9ac"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/11868_14_S2_PDL1_20x_with_global_mask.qptiff",
+      "name": "11868_14_S2_PDL1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "8bb65365-7d69-4d6b-ba4d-47b0dc3986df"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/11868_14_S3_PD1_20x_with_global_mask.qptiff",
+      "name": "11868_14_S3_PD1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "ff60fa12-356c-4660-ae9f-b10647bb189a"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/11868_14_S4_Tact_20x_with_global_mask.qptiff",
+      "name": "11868_14_S4_Tact_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "23ccdc61-7e63-42d9-82c9-b855eae7568b"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/13921_17_S2_PDL1_20x_with_global_mask.qptiff",
+      "name": "13921_17_S2_PDL1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "f0ccc788-19ef-4cb9-9eb2-51045ecf0cdc"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/13921_17_S3_PD1_20x_with_global_mask.qptiff",
+      "name": "13921_17_S3_PD1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "727daf9c-0f62-4617-876c-44dee5042a2f"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/13921_17_S4_Tact_20x_with_global_mask.qptiff",
+      "name": "13921_17_S4_Tact_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "fcdd9775-67c1-4629-97ee-654454cf3347"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/14117_18_S2_PDL1_20x_with_global_mask.qptiff",
+      "name": "14117_18_S2_PDL1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "2d1cb961-17d4-4961-bf0d-a2de44c22666"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/14117_18_S3_PD1_20x_with_global_mask.qptiff",
+      "name": "14117_18_S3_PD1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "3990a031-b06d-42a3-83a5-6229a8ba82f4"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/14117_18_S4_Tact_20x_with_global_mask.qptiff",
+      "name": "14117_18_S4_Tact_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "491f5e37-44c9-473e-a1d8-8f8119020816"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/14420_17_S2_PDL1_20x_with_global_mask.qptiff",
+      "name": "14420_17_S2_PDL1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "51eb3c8b-4740-4885-8032-ee2d66b81276"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/14420_17_S3_PD1_20x_with_global_mask.qptiff",
+      "name": "14420_17_S3_PD1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "bb67b89d-5671-4618-a43d-a39f7eb82038"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/14420_17_S4_Tact_20x_with_global_mask.qptiff",
+      "name": "14420_17_S4_Tact_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "4244c1b6-df62-4f93-8cce-1df2ab074437"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/14666_14_S2_PDL1_20x_with_global_mask.qptiff",
+      "name": "14666_14_S2_PDL1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "26e203e0-8e72-40eb-aa86-872632e51abe"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/14666_14_S3_PD1_20x_with_global_mask.qptiff",
+      "name": "14666_14_S3_PD1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "aacd171e-592d-40ef-bbd7-3c78439f00e3"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/14666_14_S4_Tact_20x_with_global_mask.qptiff",
+      "name": "14666_14_S4_Tact_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "1058976a-d675-4e6e-80ae-b5f5f0f24f5d"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/15298_18_S2_PDL1_20x_with_global_mask.qptiff",
+      "name": "15298_18_S2_PDL1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "8dddfd4f-d8e6-4767-81a1-2a7c372877c7"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/15298_18_S3_PD1_20x_with_global_mask.qptiff",
+      "name": "15298_18_S3_PD1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "bc232203-d1eb-42a9-b968-6078d0ddad16"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/15298_18_S4_Tact_20x_with_global_mask.qptiff",
+      "name": "15298_18_S4_Tact_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "f8aa4df4-2775-48f7-b72f-6e0bc7c80359"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/15823_18_S2_PDL1_20x_with_global_mask.qptiff",
+      "name": "15823_18_S2_PDL1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "19bde432-2749-4e88-bea8-2bafc43b0330"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/15823_18_S3_PD1_20x_with_global_mask.qptiff",
+      "name": "15823_18_S3_PD1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "0f1ed0d8-7ad2-454e-88d8-010cc505cdc0"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/15823_18_S4_Tact_20x_with_global_mask.qptiff",
+      "name": "15823_18_S4_Tact_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "d280a663-2771-4ac0-bf55-5b1e3c079462"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/16544_18_S2_PDL1_20x_with_global_mask.qptiff",
+      "name": "16544_18_S2_PDL1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "6be0e3db-f28b-4ad8-8c10-64b37b9e3395"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/16544_18_S3_PD1_20x_with_global_mask.qptiff",
+      "name": "16544_18_S3_PD1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "ef4d5d56-295a-45c1-9f5c-1c13eec0be35"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/16544_18_S4_Tact_20x_with_global_mask.qptiff",
+      "name": "16544_18_S4_Tact_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "3b8d3b08-149d-43aa-801a-bc85d98c9541"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/17045_08_S2_PDL1_20x_with_global_mask.qptiff",
+      "name": "17045_08_S2_PDL1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "64c3a381-77a8-4aa6-a198-29b1925ec6d6"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/17045_08_S3_PD1_20x_with_global_mask.qptiff",
+      "name": "17045_08_S3_PD1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "2fa2f00e-78ca-43ba-b3ee-8ff0d791aadf"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/17045_08_S4_Tact_20x_with_global_mask.qptiff",
+      "name": "17045_08_S4_Tact_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "9e6d07d2-4cdd-4a54-9353-f9b84a45d864"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/17070_18_S2_PDL1_20x_with_global_mask.qptiff",
+      "name": "17070_18_S2_PDL1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "a8b039c2-8890-415b-872b-c5ba52792cb7"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/17070_18_S3_PD1_20x_with_global_mask.qptiff",
+      "name": "17070_18_S3_PD1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "50d636ad-aa21-4c77-9d14-80d6a47b6cd8"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/17070_18_S4_Tact_20x_with_global_mask.qptiff",
+      "name": "17070_18_S4_Tact_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "b534ff10-095b-4ddc-a1cb-da8cbcf50a2a"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/17231_18_S2_PDL1_20x_with_global_mask.qptiff",
+      "name": "17231_18_S2_PDL1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "ac395978-aac3-457e-b01c-2d410eacd58b"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/17231_18_S3_PD1_20x_with_global_mask.qptiff",
+      "name": "17231_18_S3_PD1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "be25566e-9e1f-46c7-aa04-f14edbab6bf8"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/17231_18_S4_Tact_20x_with_global_mask.qptiff",
+      "name": "17231_18_S4_Tact_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "4c6d4f94-ebdf-4d3a-bb6b-8a85f5a9fb06"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/17825_18_S2_PDL1_20x_with_global_mask.qptiff",
+      "name": "17825_18_S2_PDL1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "fc179e7e-ee58-48f0-8a19-be0d2229dcbd"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/17825_18_S3_PD1_20x_with_global_mask.qptiff",
+      "name": "17825_18_S3_PD1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "0ad9f26a-7f20-4205-b39b-e37ec8c718ae"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/17825_18_S4_Tact_20x_with_global_mask.qptiff",
+      "name": "17825_18_S4_Tact_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "c311c3e4-de0f-46b7-9d20-f384ace05341"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/17982_17_A20_S2_PDL1_20x_with_global_mask.qptiff",
+      "name": "17982_17_A20_S2_PDL1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "1ec9b16d-be94-47b7-a609-87c229d2d6c3"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/17982_17_A20_S3_PD1_20x_with_global_mask.qptiff",
+      "name": "17982_17_A20_S3_PD1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "6b98f682-1225-4146-9cf1-c43e8e7a5c94"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/17982_17_A20_S4_Tact_20x_with_global_mask.qptiff",
+      "name": "17982_17_A20_S4_Tact_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "eab8b9cc-c7e8-428c-9c34-58aec3ee1902"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/17982_17_A21_S2_PDL1_20x_with_global_mask.qptiff",
+      "name": "17982_17_A21_S2_PDL1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "4c8a6b21-b795-4b44-a721-d1fb8ea829ba"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/17982_17_A21_S3_PD1_20x_with_global_mask.qptiff",
+      "name": "17982_17_A21_S3_PD1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "696dcd98-8290-4647-a556-62c3b4f9fdfe"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/17982_17_A21_S4_Tact_20x_with_global_mask.qptiff",
+      "name": "17982_17_A21_S4_Tact_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "884695c2-7d88-4b38-9f92-399222c397f1"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/19213_16_S2_PDL1_20x_with_global_mask.qptiff",
+      "name": "19213_16_S2_PDL1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "e1f2d667-144a-4055-aea2-13aaf1d5a416"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/19213_16_S3_PD1_20x_with_global_mask.qptiff",
+      "name": "19213_16_S3_PD1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "b7b50719-e721-42ea-a210-c4ce4d4f1a64"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/19213_16_S4_Tact_20x_with_global_mask.qptiff",
+      "name": "19213_16_S4_Tact_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "fe59b2a7-e26c-4cd4-b65f-9b7a68d09ad0"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/21688_18_S2_PDL1_20x_with_global_mask.qptiff",
+      "name": "21688_18_S2_PDL1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "7b003078-4016-44f3-99fc-a5d7c74df2ab"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/21688_18_S3_PD1_20x_with_global_mask.qptiff",
+      "name": "21688_18_S3_PD1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "e368784d-bd96-43c4-8c6b-ad7960872a7e"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/21688_18_S4_Tact_20x_with_global_mask.qptiff",
+      "name": "21688_18_S4_Tact_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "075342e2-ff53-4e03-87e5-c5795f92daad"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/23110_17_S2_PDL1_20x_with_global_mask.qptiff",
+      "name": "23110_17_S2_PDL1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "dec747fd-9f27-4a89-975c-c0c61480751a"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/23110_17_S3_PD1_20x_with_global_mask.qptiff",
+      "name": "23110_17_S3_PD1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "ea1cc21f-3653-430d-ac3f-5f5e3b0e19d1"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/23110_17_S4_Tact_20x_with_global_mask.qptiff",
+      "name": "23110_17_S4_Tact_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "3a785a09-2e60-44f1-869c-523b082899c9"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/AF_S2_PDL1_20x_with_global_mask.qptiff",
+      "name": "AF_S2_PDL1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "6cdf192e-464a-4ff5-a45b-a8fd3945b2ee"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/AF_S3_PD1_20x_with_global_mask.qptiff",
+      "name": "AF_S3_PD1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "eaea54d9-2ed9-4684-beb0-4935939f1712"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/AF_S4_Tact_20x_with_global_mask.qptiff",
+      "name": "AF_S4_Tact_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "91542761-cd7a-4cea-a268-215d2cef9242"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/RH17_2915_S2_PDL1_20x_with_global_mask.qptiff",
+      "name": "RH17_2915_S2_PDL1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "9629f598-7dac-40ea-8697-47716422fd95"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/RH17_2915_S3_PD1_20x_with_global_mask.qptiff",
+      "name": "RH17_2915_S3_PD1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "298c29b6-cfa6-4f48-aed6-45f22c382b81"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/RH18_5813_2_S2_PDL1_20x_with_global_mask.qptiff",
+      "name": "RH18_5813_2_S2_PDL1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "b1631199-cf85-4cb9-93db-7a2bd87bdbf1"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/RH18_5813_2_S3_PD1_20x_with_global_mask.qptiff",
+      "name": "RH18_5813_2_S3_PD1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "a8bb9148-10dd-4666-8808-196764c60d16"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/Tonsil_S2_PDL1_20x_with_global_mask.qptiff",
+      "name": "Tonsil_S2_PDL1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "c17930e0-a4b8-46cc-9199-b6ec136c3b28"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/Tonsil_S3_PD1_20x_with_global_mask.qptiff",
+      "name": "Tonsil_S3_PD1_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "6789a7a0-6e36-4885-8dbb-2c1301946fd3"
+    },
+    {
+      "path": "file:/D:/codes/Multiplex_Ultivue/global_nuclei_mask/Tonsil_S4_Tact_20x_with_global_mask.qptiff",
+      "name": "Tonsil_S4_Tact_20x_with_global_mask.qptiff - resolution #1",
+      "uniqueName": "ff38ab3e-8895-48ef-a25d-5e4f3ca853c5"
+    }
+  ]
+}
