@@ -235,6 +235,5 @@ In addition to citing the article, cite the Zenodo record corresponding to the s
 ## Notes
 
 - This repository accompanies the published article and may be updated as needed.
-- This repository accompanies the published article and may be updated as needed.
 - Some file paths, environment settings, or dependencies may require adjustment depending on the local system configuration.
 - This repository includes analysis scripts used for manuscript figures and downstream statistical outputs.
