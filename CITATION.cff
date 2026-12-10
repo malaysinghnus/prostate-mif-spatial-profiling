@@ -1,0 +1,132 @@
+# Software authors provisionally follow the article author list; confirm against Zenodo creator metadata.
+cff-version: 1.2.0
+message: Please cite the associated Cancer Medicine article and the Zenodo record corresponding to the
+  software version used.
+title: Prostate mIF Spatial Profiling Pipeline
+type: software
+authors:
+- family-names: Singh
+  given-names: Malay
+  orcid: https://orcid.org/0000-0002-2219-8287
+- family-names: Ong
+  given-names: Kok Haur
+  orcid: https://orcid.org/0000-0001-5221-3436
+- family-names: Li
+  given-names: Longjie
+- family-names: Young
+  given-names: David Matthew
+  orcid: https://orcid.org/0000-0003-3303-2001
+- family-names: Gole
+  given-names: Laurent
+- family-names: Belotti
+  given-names: Yuri
+  orcid: https://orcid.org/0000-0001-6153-7096
+- family-names: Huo
+  given-names: Xinmi
+  orcid: https://orcid.org/0000-0002-1969-6576
+- family-names: Han
+  given-names: Hao
+- family-names: Lau
+  given-names: Kah Weng
+- family-names: Tan
+  given-names: Char Loo
+  orcid: https://orcid.org/0000-0002-1470-3175
+- family-names: Gan
+  given-names: Li Mei
+- family-names: Choo
+  given-names: Shoa Nian
+- family-names: Sui
+  given-names: Xiaohui
+- family-names: Law
+  given-names: Chao Teng
+- family-names: Chen
+  given-names: Jinmiao
+  orcid: https://orcid.org/0000-0001-7547-6423
+- family-names: DasGupta
+  given-names: Ramanuj
+  orcid: https://orcid.org/0000-0001-9015-3729
+- family-names: Lee
+  given-names: Hwee Kuan
+  orcid: https://orcid.org/0000-0003-1932-5377
+- family-names: Hue
+  given-names: Susan Swee Shan
+- family-names: Yu
+  given-names: Weimiao
+  orcid: https://orcid.org/0000-0001-5092-1009
+- family-names: Tan
+  given-names: Soo Yong
+  orcid: https://orcid.org/0000-0002-6348-2823
+repository-code: https://github.com/malaysinghnus/prostate-mif-spatial-profiling
+version: 1.0.0
+date-released: '2026-12-04'
+doi: 10.5281/zenodo.24818846
+identifiers:
+- type: doi
+  value: 10.5281/zenodo.20371827
+  description: Concept DOI for all software versions.
+- type: doi
+  value: 10.5281/zenodo.20371828
+  description: Original archived version v1.0 cited in the article.
+license: CC-BY-4.0
+preferred-citation:
+  type: article
+  title: Structure Based Immune Profiling Using Multiplex Immunofluorescence Images for Prostate Cancer
+  authors:
+  - family-names: Singh
+    given-names: Malay
+    orcid: https://orcid.org/0000-0002-2219-8287
+  - family-names: Ong
+    given-names: Kok Haur
+    orcid: https://orcid.org/0000-0001-5221-3436
+  - family-names: Li
+    given-names: Longjie
+  - family-names: Young
+    given-names: David Matthew
+    orcid: https://orcid.org/0000-0003-3303-2001
+  - family-names: Gole
+    given-names: Laurent
+  - family-names: Belotti
+    given-names: Yuri
+    orcid: https://orcid.org/0000-0001-6153-7096
+  - family-names: Huo
+    given-names: Xinmi
+    orcid: https://orcid.org/0000-0002-1969-6576
+  - family-names: Han
+    given-names: Hao
+  - family-names: Lau
+    given-names: Kah Weng
+  - family-names: Tan
+    given-names: Char Loo
+    orcid: https://orcid.org/0000-0002-1470-3175
+  - family-names: Gan
+    given-names: Li Mei
+  - family-names: Choo
+    given-names: Shoa Nian
+  - family-names: Sui
+    given-names: Xiaohui
+  - family-names: Law
+    given-names: Chao Teng
+  - family-names: Chen
+    given-names: Jinmiao
+    orcid: https://orcid.org/0000-0001-7547-6423
+  - family-names: DasGupta
+    given-names: Ramanuj
+    orcid: https://orcid.org/0000-0001-9015-3729
+  - family-names: Lee
+    given-names: Hwee Kuan
+    orcid: https://orcid.org/0000-0003-1932-5377
+  - family-names: Hue
+    given-names: Susan Swee Shan
+  - family-names: Yu
+    given-names: Weimiao
+    orcid: https://orcid.org/0000-0001-5092-1009
+  - family-names: Tan
+    given-names: Soo Yong
+    orcid: https://orcid.org/0000-0002-6348-2823
+  journal: Cancer Medicine
+  year: 2026
+  volume: 15
+  issue: 12
+  doi: 10.1002/cam4.72514
+  url: https://doi.org/10.1002/cam4.72514
+  start: e72514
